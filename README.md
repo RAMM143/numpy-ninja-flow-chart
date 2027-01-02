@@ -1,66 +1,66 @@
 The Workflow link
-👏[[Link](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857192022&usg=AOvVaw1pfyktd62Fim4WZvCnrZuF){.c2}]{.c0}
+👏[[Link](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572509274&usg=AOvVaw0K0BcydMxc-iS1lfMaB5tn){.c1}]{.c3}
 
-[]{.c3}
+[]{.c0}
 
-### [Paragraph]{.c4} {#h.mpda4mgbgq73 .c6}
+### [Paragraph]{.c2} {#h.mpda4mgbgq73 .c9}
 
 [In the bustling marketplace, merchants displayed vibrant textiles,
 fragrant spices, and intricate ornaments. Travelers from distant lands
 marveled at the diverse culture, while local artisans showcased their
 craftsmanship. The air was filled with animated chatter, blending
 languages from across the world, creating a lively yet harmonious
-atmosphere.]{.c3}
+atmosphere.]{.c0}
 
 ------------------------------------------------------------------------
 
-[]{.c3}
+[]{.c0}
 
-### [Words & Meanings]{.c4} {#h.3aalkbh4jm0b .c6}
+### [Words & Meanings]{.c2} {#h.3aalkbh4jm0b .c9}
 
-1.  [[Bustling](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857192432&usg=AOvVaw2lblK7KeJZ4zJJC9Kq40WD){.c2}]{.c0}[ --
+1.  [[Bustling](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572509974&usg=AOvVaw12J5Y13z207Vqx6hUwXded){.c1}]{.c3}[ --
     full of lively activity.\
-    ]{.c3}
-2.  [[Marketplace](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857192554&usg=AOvVaw0RoCNeAzCOdEXJKQw2aiBs){.c2}]{.c0}[ --
+    ]{.c0}
+2.  [[Marketplace](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572510151&usg=AOvVaw3zpIS7YGRQ6Wa8yS7w-C9z){.c1}]{.c3}[ --
     a place where goods are bought and sold.\
-    ]{.c3}
-3.  [[Merchants](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857192662&usg=AOvVaw0JSePsSHq1yax9kiQivp2K){.c2}]{.c0}[ --
+    ]{.c0}
+3.  [[Merchants](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572510295&usg=AOvVaw3a6vua5NqZhvcFztgzOZxs){.c1}]{.c3}[ --
     people who sell goods, especially in large quantities.\
-    ]{.c3}
-4.  [[Vibrant](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857192760&usg=AOvVaw2oDQPp_sTp1cpRQnl1jUHm){.c2}
-    ]{.c0}[-- full of life and energy.\
-    ]{.c3}
-5.  [[Textiles](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857192845&usg=AOvVaw3ZOXjx-m7T7j6R8xPk5WXT){.c2}]{.c0}[ --
+    ]{.c0}
+4.  [[Vibrant](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572510440&usg=AOvVaw2qYDSmrYdY6X6jUDGkGwvT){.c1}
+    ]{.c3}[-- full of life and energy.\
+    ]{.c0}
+5.  [[Textiles](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572510577&usg=AOvVaw1NWUqsIhYzlG4Ix4DSmO0F){.c1}]{.c3}[ --
     types of cloth or woven fabric.\
-    ]{.c3}
-6.  [[Fragrant](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857192938&usg=AOvVaw3eDwKpxYebHQMGq1GfxoGh){.c2}]{.c0}[ --
+    ]{.c0}
+6.  [[Fragrant](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572510705&usg=AOvVaw0-mgbq873ktfXvS3EWn5wl){.c1}]{.c3}[ --
     having a pleasant smell.\
-    ]{.c3}
-7.  [[Intricate](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857193025&usg=AOvVaw2mjFyJ9oNx_ReuT-c5c_Pc){.c2}]{.c0}[ --
+    ]{.c0}
+7.  [[Intricate](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572510868&usg=AOvVaw1q4jrXr3jXSVUWxsqcmtyZ){.c1}]{.c3}[ --
     very detailed or complex.\
-    ]{.c3}
-8.  [[Ornaments](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857193108&usg=AOvVaw2MSBxCd5Bjq9JkUqYPENzH){.c2}]{.c0}[ --
+    ]{.c0}
+8.  [[Ornaments](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572510994&usg=AOvVaw13fvhg78l8sVfhisAFF0W5){.c1}]{.c3}[ --
     decorative objects used to beautify something.\
-    ]{.c3}
-9.  [[Travelers](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857193197&usg=AOvVaw3Ea34l4_c8T9NvbfMKrcxx){.c2}]{.c0}[ --
+    ]{.c0}
+9.  [[Travelers](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572511117&usg=AOvVaw3pfxoxLyi-jdidTXireV1y){.c1}]{.c3}[ --
     people who are journeying from one place to another.\
-    ]{.c3}
-10. [[Distant](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857193284&usg=AOvVaw3DtyJU1dcyLgRpEwuOW_KR){.c2}]{.c0}[ --
+    ]{.c0}
+10. [[Distant](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572511257&usg=AOvVaw3BHevdbLj5y0y2fr5eGf_o){.c1}]{.c3}[ --
     far away in space or time.\
-    ]{.c3}
-11. [[Diverse](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857193367&usg=AOvVaw2Ac02veDcnUYlB_DqCwZVC){.c2}]{.c0}[ --
+    ]{.c0}
+11. [[Diverse](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572511382&usg=AOvVaw0ShK2VAo88nmkvX79vDLVc){.c1}]{.c3}[ --
     showing a great deal of variety.\
-    ]{.c3}
-12. [[Culture](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857193466&usg=AOvVaw0Ury0s1lsh7xeUlZl5LG6p){.c2}]{.c0}[ --
+    ]{.c0}
+12. [[Culture](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572511514&usg=AOvVaw08GMOUw-WkR45Rq8Ks7P-6){.c1}]{.c3}[ --
     the customs, arts, and social institutions of a group.\
-    ]{.c3}
-13. [[Artisans](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857193559&usg=AOvVaw2fVo4GT7UsLU_N-bAAnZBF){.c2}]{.c0}[ --
+    ]{.c0}
+13. [[Artisans](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572511640&usg=AOvVaw2zCLOY9K8hTLj5Goda9Xpf){.c1}]{.c3}[ --
     skilled craft workers who make things by hand.\
-    ]{.c3}
-14. [[Chatter](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857193648&usg=AOvVaw1NTl1eCUuhmGyH70fK822-){.c2}]{.c0}[ --
+    ]{.c0}
+14. [[Chatter](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572511770&usg=AOvVaw0h5Mq_pEjKNIs_1_T4l58a){.c1}]{.c3}[ --
     fast and continuous talk.\
-    ]{.c3}
-15. [[Harmonious](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798856857193779&usg=AOvVaw0HdJrQGDq42lzRRUiChDR4){.c2}
-    ]{.c0}[-- forming a pleasing or consistent whole.]{.c3}
+    ]{.c0}
+15. [[Harmonious](https://www.google.com/url?q=http://www.google.com&sa=D&source=editors&ust=1798881572511900&usg=AOvVaw0a1Cre6kxtXEOksVu_MrdT){.c1}
+    ]{.c3}[-- forming a pleasing or consistent whole.]{.c0}
 
-[]{.c3}
+[]{.c0}
